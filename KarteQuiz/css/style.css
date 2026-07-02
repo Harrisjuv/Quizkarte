@@ -1,0 +1,293 @@
+body
+{
+    margin:0;
+    padding:0;
+    font-family: 'Quicksand', sans-serif;
+    background-color: #fdfdfd;
+    color: #333;
+}
+header
+{
+    background: linear-gradient(90deg, #8360c3, #2ebf91);
+    width: 100%;
+    box-sizing: border-box;
+    margin:0;
+    padding: 15px 40px;
+    display:flex;
+    align-items: center;
+    gap:20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    
+}
+h1
+{
+    color:azure;
+    margin:0;
+    font-weight: 700;
+}
+
+main{
+    max-width: 900px;
+    margin:30px auto;
+    padding:0 20px;
+}
+.firstblock
+{
+    display:flex;
+    margin:auto;
+     background-color:#f7f9fa;
+     
+    border-radius: 15px;
+    border:1px solid #eef2f5;
+padding: 25px;
+
+box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+
+}
+
+#cards{
+    margin-top:40px;
+}
+
+.selection-title
+{
+    display:flex;
+    align-items:center;
+    margin-bottom: 20px;
+}
+
+.selection-title h2
+{
+    margin:0;
+    font: size 1.4rem;
+}
+
+.selection-title i
+{
+    color: rgb(122, 69, 206);      /*  dossier */
+  font-size: 22px;     /* Taille de l'icône */
+  margin-right: 12px;  /* Espace entre l'icône et le texte */
+}
+
+
+
+#newSet,#newcard
+{
+    border-color:rgb(122, 69, 206);
+    
+  color: rgb(122, 69, 206);
+  
+  }
+
+  #newSet:hover ,#newcard:hover
+  {
+    background-color: rgb(122, 69, 206);
+    color:white;
+  }
+
+#deleteSet,#deleteCard
+{
+    border-color:red;
+    color:red;
+     
+
+}
+
+#deleteSet:hover ,#deleteCard:hover
+{
+    background-color: red;
+    color:white;
+}
+#BearbeitenCard 
+{
+    border-color:rgba(41, 223, 138, 0.788);
+    color:rgba(41, 223, 138, 0.788);
+    
+    
+}
+#BearbeitenCard:hover
+{
+    background-color: #2ebf91;
+    color:white;
+}
+#BearbeitenCard i
+ {
+      color:rgba(41, 223, 138, 0.788);
+ }
+
+ 
+
+#deleteCard i 
+{
+    color:red;
+}
+
+button:hover i
+{
+    color: rgb(90, 89, 110);
+}
+.cards-header
+{
+    display:flex;
+
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.title-group
+{
+    display:flex;
+    align-items: center;
+}
+
+.navigation
+{
+   
+    display:flex;
+    justify-content: center;
+   gap:100px;
+   margin-top: 25px;
+        
+}
+.navigation i 
+{
+    color:rgb(122, 69, 206);
+    font-size: 50px;
+    
+}
+#previousCard,#nextCard
+{
+    border:none;
+    background-color: white;
+    cursor :pointer;
+}
+
+#previousCard:hover
+{
+    transform: translateX(-4px);
+}
+
+#nextCard:hover
+{
+    transform: translateX(4px);
+}
+
+.flashcard{
+    width: 100%;
+    max-width: 450px;
+    height: 280px;
+    border: 1px solid #e0e0e0;
+    border-radius: 20px;
+
+    background: white;
+box-sizing: border-box;
+    box-shadow: 0 10px 20px rgba(0,0,0,.15);
+
+    display:flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+    margin:auto;
+    padding:20px;
+}
+
+.flashcard:hover
+{
+     transition: 0.3s;
+    transform: translateY(-5px);
+    box-shadow: 0px 15px 30px rgba(131, 96, 195, 0.15);
+
+}
+
+#cardCounter
+{
+    margin:auto;
+}
+
+button
+{
+    font-family:'Quicksand', sans-serif;
+    font-weight: 700;
+    font-size: 0.9rem;
+    background: transparent;
+    border-style: solid;
+    display:inline-flex;
+    transition: all 0.25s ease;
+    padding: 10px 22px;
+    border-radius: 50px;
+    cursor: pointer;
+    border-width: 2px;
+    align-items: center;
+    gap:8px;
+}
+
+button:disabled
+{
+    opacity:0.4;
+    cursor: not-allowed;
+}
+
+.set-controls, .cardActions
+{
+    display:flex;
+    gap:10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+#courseSelect
+{
+    padding: 10px 15px;
+    border-radius: 50px;
+    border: 2px solid #d9d9d9;
+    font-family: inherit;
+    outline:none;
+    cursor: pointer;
+}
+
+#cardCounter
+{
+    text-align: center;
+    font-weight: 700;
+    color:#777;
+    margin: 20px 0 10px 0;
+}
+
+#showAnswer
+{
+    background: #8360c3;
+    border-color:#8360c3;
+    color:white;
+    padding: 12px 30px;
+    
+}
+
+#showAnswer:hover
+{
+    background:  #6f4eb3;
+    border-color:  #6f4eb3;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(131, 96, 195, 0.3);
+}
+
+footer
+{
+    text-align: left;
+    padding: 30px 0;
+    color:#999;
+    font-size: 0.9rem;
+
+}
+
+.lowerButton
+{
+    display :flex;
+    margin:auto;
+    align-items: center;
+    justify-content: center;
+    gap:50px;
+}
